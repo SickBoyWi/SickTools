@@ -5,6 +5,9 @@
     <RootNamespace>SickTools</RootNamespace>
     <AssemblyName>SickTools</AssemblyName>
     <LangVersion>9.0</LangVersion>
+    <Configurations>RW1.4;RW1.5;RW1.6;RW1.7</Configurations>
+    <AssemblyVersion>1.7.0.0</AssemblyVersion>
+    <FileVersion>1.7.0.0</FileVersion>
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="..\SickCompAbilityUser\SickCompAbilityUser.csproj" />

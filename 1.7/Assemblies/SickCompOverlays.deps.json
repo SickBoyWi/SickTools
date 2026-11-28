@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SickCompOverlays/1.6.0.0\r\n": {
+        "runtime": {
+          "SickCompOverlays.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SickCompOverlays/1.6.0.0\r\n": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

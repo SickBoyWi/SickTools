@@ -1,0 +1,68 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BackUp\\Modding\\RimWorld\\Repositories\\SickTools\\Source\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A9BB3654-E980-4A2D-98DE-3FFCB71BB54C}|AllModdingComponents\\SickCompOverlays\\SickCompOverlays.csproj|d:\\backup\\modding\\rimworld\\repositories\\sicktools\\source\\allmoddingcomponents\\sickcompoverlays\\sickcompoverlays.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A9BB3654-E980-4A2D-98DE-3FFCB71BB54C}|AllModdingComponents\\SickCompOverlays\\SickCompOverlays.csproj|solutionrelative:allmoddingcomponents\\sickcompoverlays\\sickcompoverlays.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{417B8649-7A66-4580-8C75-473E46DA9C7A}|AllModdingComponents\\SickCompAbilityUser\\SickCompAbilityUser.csproj|d:\\backup\\modding\\rimworld\\repositories\\sicktools\\source\\allmoddingcomponents\\sickcompabilityuser\\sickcompabilityuser.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{417B8649-7A66-4580-8C75-473E46DA9C7A}|AllModdingComponents\\SickCompAbilityUser\\SickCompAbilityUser.csproj|solutionrelative:allmoddingcomponents\\sickcompabilityuser\\sickcompabilityuser.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4FC16277-5CB6-4A78-90FB-27F09888708A}|AllModdingComponents\\SickAbilityUserAI\\SickAbilityUserAI.csproj|d:\\backup\\modding\\rimworld\\repositories\\sicktools\\source\\allmoddingcomponents\\sickabilityuserai\\sickabilityuserai.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{4FC16277-5CB6-4A78-90FB-27F09888708A}|AllModdingComponents\\SickAbilityUserAI\\SickAbilityUserAI.csproj|solutionrelative:allmoddingcomponents\\sickabilityuserai\\sickabilityuserai.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SickCompOverlays",
+              "DocumentMoniker": "D:\\BackUp\\Modding\\RimWorld\\Repositories\\SickTools\\Source\\AllModdingComponents\\SickCompOverlays\\SickCompOverlays.csproj",
+              "RelativeDocumentMoniker": "AllModdingComponents\\SickCompOverlays\\SickCompOverlays.csproj",
+              "ToolTip": "D:\\BackUp\\Modding\\RimWorld\\Repositories\\SickTools\\Source\\AllModdingComponents\\SickCompOverlays\\SickCompOverlays.csproj",
+              "RelativeToolTip": "AllModdingComponents\\SickCompOverlays\\SickCompOverlays.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-28T15:17:26.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SickCompAbilityUser",
+              "DocumentMoniker": "D:\\BackUp\\Modding\\RimWorld\\Repositories\\SickTools\\Source\\AllModdingComponents\\SickCompAbilityUser\\SickCompAbilityUser.csproj",
+              "RelativeDocumentMoniker": "AllModdingComponents\\SickCompAbilityUser\\SickCompAbilityUser.csproj",
+              "ToolTip": "D:\\BackUp\\Modding\\RimWorld\\Repositories\\SickTools\\Source\\AllModdingComponents\\SickCompAbilityUser\\SickCompAbilityUser.csproj",
+              "RelativeToolTip": "AllModdingComponents\\SickCompAbilityUser\\SickCompAbilityUser.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-28T15:16:27.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SickAbilityUserAI",
+              "DocumentMoniker": "D:\\BackUp\\Modding\\RimWorld\\Repositories\\SickTools\\Source\\AllModdingComponents\\SickAbilityUserAI\\SickAbilityUserAI.csproj",
+              "RelativeDocumentMoniker": "AllModdingComponents\\SickAbilityUserAI\\SickAbilityUserAI.csproj",
+              "ToolTip": "D:\\BackUp\\Modding\\RimWorld\\Repositories\\SickTools\\Source\\AllModdingComponents\\SickAbilityUserAI\\SickAbilityUserAI.csproj",
+              "RelativeToolTip": "AllModdingComponents\\SickAbilityUserAI\\SickAbilityUserAI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-28T15:07:19.5Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

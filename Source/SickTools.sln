@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
-# Visual Studio Version 16
-VisualStudioVersion = 16.0.30804.86
+# Visual Studio Version 18
+VisualStudioVersion = 18.10.12224.181 stable
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SickCompAbilityUser", "AllModdingComponents\SickCompAbilityUser\SickCompAbilityUser.csproj", "{417B8649-7A66-4580-8C75-473E46DA9C7A}"
 EndProject
@@ -24,9 +24,6 @@ EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "SickCompOverlays", "AllModdingComponents\SickCompOverlays\SickCompOverlays.csproj", "{A9BB3654-E980-4A2D-98DE-3FFCB71BB54C}"
 EndProject
 Global
-	GlobalSection(SharedMSBuildProjectFiles) = preSolution
-		Shared\!Shared.projitems*{c30579d1-0532-46b4-98ce-fa5cefa87a43}*SharedItemsImports = 13
-	EndGlobalSection
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
@@ -34,6 +31,7 @@ Global
 		RW1.4Unstable|Any CPU = RW1.4Unstable|Any CPU
 		RW1.5|Any CPU = RW1.5|Any CPU
 		RW1.6|Any CPU = RW1.6|Any CPU
+		RW1.7|Any CPU = RW1.7|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{417B8649-7A66-4580-8C75-473E46DA9C7A}.Debug|Any CPU.ActiveCfg = RW1.4|Any CPU
@@ -48,6 +46,7 @@ Global
 		{417B8649-7A66-4580-8C75-473E46DA9C7A}.RW1.5|Any CPU.Build.0 = RW1.5|Any CPU
 		{417B8649-7A66-4580-8C75-473E46DA9C7A}.RW1.6|Any CPU.ActiveCfg = RW1.6|Any CPU
 		{417B8649-7A66-4580-8C75-473E46DA9C7A}.RW1.6|Any CPU.Build.0 = RW1.6|Any CPU
+		{417B8649-7A66-4580-8C75-473E46DA9C7A}.RW1.7|Any CPU.ActiveCfg = RW1.7|Any CPU
 		{08E20D0E-4493-4DFE-9212-DEC323F26E89}.Debug|Any CPU.ActiveCfg = RW1.4|Any CPU
 		{08E20D0E-4493-4DFE-9212-DEC323F26E89}.Debug|Any CPU.Build.0 = RW1.4|Any CPU
 		{08E20D0E-4493-4DFE-9212-DEC323F26E89}.Release|Any CPU.ActiveCfg = RW1.6|Any CPU
@@ -60,6 +59,7 @@ Global
 		{08E20D0E-4493-4DFE-9212-DEC323F26E89}.RW1.5|Any CPU.Build.0 = RW1.5|Any CPU
 		{08E20D0E-4493-4DFE-9212-DEC323F26E89}.RW1.6|Any CPU.ActiveCfg = RW1.6|Any CPU
 		{08E20D0E-4493-4DFE-9212-DEC323F26E89}.RW1.6|Any CPU.Build.0 = RW1.6|Any CPU
+		{08E20D0E-4493-4DFE-9212-DEC323F26E89}.RW1.7|Any CPU.ActiveCfg = RW1.7|Any CPU
 		{106BF102-0379-41CF-9C5D-E21AAC5F051B}.Debug|Any CPU.ActiveCfg = RW1.4|Any CPU
 		{106BF102-0379-41CF-9C5D-E21AAC5F051B}.Debug|Any CPU.Build.0 = RW1.4|Any CPU
 		{106BF102-0379-41CF-9C5D-E21AAC5F051B}.Release|Any CPU.ActiveCfg = RW1.6|Any CPU
@@ -72,6 +72,8 @@ Global
 		{106BF102-0379-41CF-9C5D-E21AAC5F051B}.RW1.5|Any CPU.Build.0 = RW1.5|Any CPU
 		{106BF102-0379-41CF-9C5D-E21AAC5F051B}.RW1.6|Any CPU.ActiveCfg = RW1.6|Any CPU
 		{106BF102-0379-41CF-9C5D-E21AAC5F051B}.RW1.6|Any CPU.Build.0 = RW1.6|Any CPU
+		{106BF102-0379-41CF-9C5D-E21AAC5F051B}.RW1.7|Any CPU.ActiveCfg = RW1.7|Any CPU
+		{106BF102-0379-41CF-9C5D-E21AAC5F051B}.RW1.7|Any CPU.Build.0 = RW1.7|Any CPU
 		{4FC16277-5CB6-4A78-90FB-27F09888708A}.Debug|Any CPU.ActiveCfg = RW1.4|Any CPU
 		{4FC16277-5CB6-4A78-90FB-27F09888708A}.Debug|Any CPU.Build.0 = RW1.4|Any CPU
 		{4FC16277-5CB6-4A78-90FB-27F09888708A}.Release|Any CPU.ActiveCfg = RW1.6|Any CPU
@@ -84,6 +86,8 @@ Global
 		{4FC16277-5CB6-4A78-90FB-27F09888708A}.RW1.5|Any CPU.Build.0 = RW1.5|Any CPU
 		{4FC16277-5CB6-4A78-90FB-27F09888708A}.RW1.6|Any CPU.ActiveCfg = RW1.6|Any CPU
 		{4FC16277-5CB6-4A78-90FB-27F09888708A}.RW1.6|Any CPU.Build.0 = RW1.6|Any CPU
+		{4FC16277-5CB6-4A78-90FB-27F09888708A}.RW1.7|Any CPU.ActiveCfg = RW1.7|Any CPU
+		{4FC16277-5CB6-4A78-90FB-27F09888708A}.RW1.7|Any CPU.Build.0 = RW1.7|Any CPU
 		{9A3BF1D4-6693-481F-BBF1-3D66AFD8BE6C}.Debug|Any CPU.ActiveCfg = RW1.4|Any CPU
 		{9A3BF1D4-6693-481F-BBF1-3D66AFD8BE6C}.Debug|Any CPU.Build.0 = RW1.4|Any CPU
 		{9A3BF1D4-6693-481F-BBF1-3D66AFD8BE6C}.Release|Any CPU.ActiveCfg = RW1.6|Any CPU
@@ -96,6 +100,8 @@ Global
 		{9A3BF1D4-6693-481F-BBF1-3D66AFD8BE6C}.RW1.5|Any CPU.Build.0 = RW1.5|Any CPU
 		{9A3BF1D4-6693-481F-BBF1-3D66AFD8BE6C}.RW1.6|Any CPU.ActiveCfg = RW1.6|Any CPU
 		{9A3BF1D4-6693-481F-BBF1-3D66AFD8BE6C}.RW1.6|Any CPU.Build.0 = RW1.6|Any CPU
+		{9A3BF1D4-6693-481F-BBF1-3D66AFD8BE6C}.RW1.7|Any CPU.ActiveCfg = RW1.7|Any CPU
+		{9A3BF1D4-6693-481F-BBF1-3D66AFD8BE6C}.RW1.7|Any CPU.Build.0 = RW1.7|Any CPU
 		{A9BB3654-E980-4A2D-98DE-3FFCB71BB54C}.Debug|Any CPU.ActiveCfg = RW1.4|Any CPU
 		{A9BB3654-E980-4A2D-98DE-3FFCB71BB54C}.Debug|Any CPU.Build.0 = RW1.4|Any CPU
 		{A9BB3654-E980-4A2D-98DE-3FFCB71BB54C}.Release|Any CPU.ActiveCfg = RW1.6|Any CPU
@@ -108,11 +114,16 @@ Global
 		{A9BB3654-E980-4A2D-98DE-3FFCB71BB54C}.RW1.5|Any CPU.Build.0 = RW1.5|Any CPU
 		{A9BB3654-E980-4A2D-98DE-3FFCB71BB54C}.RW1.6|Any CPU.ActiveCfg = RW1.6|Any CPU
 		{A9BB3654-E980-4A2D-98DE-3FFCB71BB54C}.RW1.6|Any CPU.Build.0 = RW1.6|Any CPU
+		{A9BB3654-E980-4A2D-98DE-3FFCB71BB54C}.RW1.7|Any CPU.ActiveCfg = RW1.7|Any CPU
+		{A9BB3654-E980-4A2D-98DE-3FFCB71BB54C}.RW1.7|Any CPU.Build.0 = RW1.7|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {3B2E7643-26CC-403B-B61C-EAEB6734264E}
+	EndGlobalSection
+	GlobalSection(SharedMSBuildProjectFiles) = preSolution
+		Shared\!Shared.projitems*{c30579d1-0532-46b4-98ce-fa5cefa87a43}*SharedItemsImports = 13
 	EndGlobalSection
 EndGlobal

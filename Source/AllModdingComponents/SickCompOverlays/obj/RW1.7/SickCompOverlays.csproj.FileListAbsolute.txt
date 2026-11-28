@@ -1,0 +1,11 @@
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\1.7\Assemblies\SickCompOverlays.deps.json
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\1.7\Assemblies\SickCompOverlays.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOverlays\obj\RW1.7\SickCompOverlays.csproj.AssemblyReference.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOverlays\obj\RW1.7\SickCompOverlays.GeneratedMSBuildEditorConfig.editorconfig
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOverlays\obj\RW1.7\SickCompOverlays.AssemblyInfoInputs.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOverlays\obj\RW1.7\SickCompOverlays.AssemblyInfo.cs
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOverlays\obj\RW1.7\SickCompOverlays.csproj.CoreCompileInputs.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOverlays\obj\RW1.7\SickCompOverlays.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOverlays\obj\RW1.7\refint\SickCompOverlays.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOverlays\obj\RW1.7\ref\SickCompOverlays.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOverlays\obj\RW1.7\SickComp.A0D1FD62.Up2Date

@@ -1,0 +1,11 @@
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\1.7\Assemblies\SickAbilityUser.deps.json
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\1.7\Assemblies\SickAbilityUser.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompAbilityUser\obj\RW1.7\SickCompAbilityUser.csproj.AssemblyReference.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompAbilityUser\obj\RW1.7\SickCompAbilityUser.GeneratedMSBuildEditorConfig.editorconfig
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompAbilityUser\obj\RW1.7\SickCompAbilityUser.AssemblyInfoInputs.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompAbilityUser\obj\RW1.7\SickCompAbilityUser.AssemblyInfo.cs
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompAbilityUser\obj\RW1.7\SickCompAbilityUser.csproj.CoreCompileInputs.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompAbilityUser\obj\RW1.7\SickAbilityUser.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompAbilityUser\obj\RW1.7\refint\SickAbilityUser.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompAbilityUser\obj\RW1.7\ref\SickAbilityUser.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompAbilityUser\obj\RW1.7\SickComp.55DAAB57.Up2Date

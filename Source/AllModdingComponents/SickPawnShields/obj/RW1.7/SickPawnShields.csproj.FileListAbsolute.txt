@@ -1,0 +1,11 @@
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\1.7\Assemblies\SickPawnShields.deps.json
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\1.7\Assemblies\SickPawnShields.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickPawnShields\obj\RW1.7\SickPawnShields.csproj.AssemblyReference.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickPawnShields\obj\RW1.7\SickPawnShields.GeneratedMSBuildEditorConfig.editorconfig
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickPawnShields\obj\RW1.7\SickPawnShields.AssemblyInfoInputs.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickPawnShields\obj\RW1.7\SickPawnShields.AssemblyInfo.cs
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickPawnShields\obj\RW1.7\SickPawnShields.csproj.CoreCompileInputs.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickPawnShields\obj\RW1.7\SickPawnShields.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickPawnShields\obj\RW1.7\refint\SickPawnShields.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickPawnShields\obj\RW1.7\ref\SickPawnShields.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickPawnShields\obj\RW1.7\SickPawn.29A58460.Up2Date

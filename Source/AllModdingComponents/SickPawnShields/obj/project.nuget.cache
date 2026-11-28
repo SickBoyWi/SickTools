@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "foBONbcFnjOFbTiSPzXzxFKlRq0DHW13ffRE7Zup9HSkxtprhiEbiwYp2j+NYUKPFmbNPlOx7O+DyW05Fz2fVA==",
+  "dgSpecHash": "Vg1DEVseL2k=",
   "success": true,
   "projectFilePath": "D:\\BackUp\\Modding\\RimWorld\\Repositories\\SickTools\\Source\\AllModdingComponents\\SickPawnShields\\SickPawnShields.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\johnn\\.nuget\\packages\\krafs.rimworld.ref\\1.6.4633\\krafs.rimworld.ref.1.6.4633.nupkg.sha512",
+    "C:\\Users\\johnn\\.nuget\\packages\\krafs.rimworld.ref\\1.7.5021-unstable\\krafs.rimworld.ref.1.7.5021-unstable.nupkg.sha512",
     "C:\\Users\\johnn\\.nuget\\packages\\lib.harmony\\2.3.1.1\\lib.harmony.2.3.1.1.nupkg.sha512"
   ],
   "logs": []

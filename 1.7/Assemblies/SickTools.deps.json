@@ -1,0 +1,52 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SickTools/1.6.0.0\r\n": {
+        "dependencies": {
+          "SickAbilityUser": "1.6.0",
+          "SickAbilityUser.Reference": "1.7.0.0"
+        },
+        "runtime": {
+          "SickTools.dll": {}
+        }
+      },
+      "SickAbilityUser/1.6.0": {
+        "runtime": {
+          "SickAbilityUser.dll": {
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SickAbilityUser.Reference/1.7.0.0": {
+        "runtime": {
+          "SickAbilityUser.dll": {
+            "assemblyVersion": "1.7.0.0",
+            "fileVersion": "1.7.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SickTools/1.6.0.0\r\n": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SickAbilityUser/1.6.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "SickAbilityUser.Reference/1.7.0.0": {
+      "type": "reference",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

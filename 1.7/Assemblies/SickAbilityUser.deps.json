@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "SickAbilityUser/1.6.0.0\r\n": {
+        "runtime": {
+          "SickAbilityUser.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SickAbilityUser/1.6.0.0\r\n": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickTools\obj\RW1.7\SickTools.csproj.AssemblyReference.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickTools\obj\RW1.7\SickTools.GeneratedMSBuildEditorConfig.editorconfig
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickTools\obj\RW1.7\SickTools.AssemblyInfoInputs.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickTools\obj\RW1.7\SickTools.AssemblyInfo.cs
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickTools\obj\RW1.7\SickTools.csproj.CoreCompileInputs.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\1.7\Assemblies\SickTools.deps.json
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\1.7\Assemblies\SickTools.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickTools\obj\RW1.7\SickTools.csproj.Up2Date
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickTools\obj\RW1.7\SickTools.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickTools\obj\RW1.7\refint\SickTools.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickTools\obj\RW1.7\ref\SickTools.dll
