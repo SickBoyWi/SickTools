@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SickAbilityUser")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("RW1.7")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.7.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.6.0.0\r\n+a28e9444983b4a816b2f962c520587e6c627180f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.6.0.0\r\n+a9ea220438eb2f79067a4b98984af23647ae1dad")]
 [assembly: System.Reflection.AssemblyProductAttribute("SickAbilityUser")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SickAbilityUser")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.7.0.0")]
