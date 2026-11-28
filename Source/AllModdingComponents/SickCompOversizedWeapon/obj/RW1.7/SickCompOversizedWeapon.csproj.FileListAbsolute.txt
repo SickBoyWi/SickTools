@@ -1,0 +1,11 @@
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\1.7\Assemblies\SickCompOversizedWeapon.deps.json
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\1.7\Assemblies\SickCompOversizedWeapon.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOversizedWeapon\obj\RW1.7\SickCompOversizedWeapon.csproj.AssemblyReference.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOversizedWeapon\obj\RW1.7\SickCompOversizedWeapon.GeneratedMSBuildEditorConfig.editorconfig
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOversizedWeapon\obj\RW1.7\SickCompOversizedWeapon.AssemblyInfoInputs.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOversizedWeapon\obj\RW1.7\SickCompOversizedWeapon.AssemblyInfo.cs
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOversizedWeapon\obj\RW1.7\SickCompOversizedWeapon.csproj.CoreCompileInputs.cache
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOversizedWeapon\obj\RW1.7\SickCompOversizedWeapon.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOversizedWeapon\obj\RW1.7\refint\SickCompOversizedWeapon.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOversizedWeapon\obj\RW1.7\ref\SickCompOversizedWeapon.dll
+D:\BackUp\Modding\RimWorld\Repositories\SickTools\Source\AllModdingComponents\SickCompOversizedWeapon\obj\RW1.7\SickComp.10D01DB3.Up2Date
